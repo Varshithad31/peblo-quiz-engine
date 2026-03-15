@@ -1,0 +1,78 @@
+{
+  "source_id": "SRC_001",
+  "num_generated": 12,
+  "questions": [
+    {
+      "id": "Q_0001",
+      "question": "How many sides does a triangle have?",
+      "question_type": "MCQ",
+      "options": ["2", "3", "4", "5"],
+      "answer": "3",
+      "difficulty": "easy",
+      "subject": "Math",
+      "topic": "Shapes Around Us",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_02"
+    },
+    {
+      "id": "Q_0002",
+      "question": "A circle has corners.",
+      "question_type": "TrueFalse",
+      "options": null,
+      "answer": "False",
+      "difficulty": "easy",
+      "subject": "Math",
+      "topic": "Shapes Around Us",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_02"
+    },
+    {
+      "id": "Q_0003",
+      "question": "A rectangle has ___ sides.",
+      "question_type": "FillBlank",
+      "options": null,
+      "answer": "4",
+      "difficulty": "medium",
+      "subject": "Math",
+      "topic": "Shapes Around Us",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_02"
+    },
+    {
+      "id": "Q_0004",
+      "question": "Which of these objects is shaped like a circle?",
+      "question_type": "MCQ",
+      "options": ["Door", "Window", "Wheel", "Pizza slice"],
+      "answer": "Wheel",
+      "difficulty": "easy",
+      "subject": "Math",
+      "topic": "Shapes Around Us",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_02"
+    },
+    {
+      "id": "Q_0005",
+      "question": "What is 3 + 4?",
+      "question_type": "MCQ",
+      "options": ["5", "6", "7", "8"],
+      "answer": "7",
+      "difficulty": "medium",
+      "subject": "Math",
+      "topic": "Addition With Small Numbers",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_03"
+    },
+    {
+      "id": "Q_0006",
+      "question": "Adding two numbers together always gives a bigger number than either of the original numbers.",
+      "question_type": "TrueFalse",
+      "options": null,
+      "answer": "True",
+      "difficulty": "hard",
+      "subject": "Math",
+      "topic": "Addition With Small Numbers",
+      "grade": 1,
+      "source_chunk_id": "SRC_001_CH_03"
+    }
+  ]
+}

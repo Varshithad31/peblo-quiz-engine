@@ -1,0 +1,69 @@
+{
+  "submit_answer_correct": {
+    "request": {
+      "student_id": "S001",
+      "question_id": "Q_0001",
+      "selected_answer": "3"
+    },
+    "response": {
+      "student_id": "S001",
+      "question_id": "Q_0001",
+      "selected_answer": "3",
+      "correct_answer": "3",
+      "is_correct": true,
+      "next_difficulty": "easy",
+      "correct_streak": 1,
+      "accuracy_pct": 100.0,
+      "total_answered": 1
+    }
+  },
+  "submit_answer_after_streak": {
+    "note": "After 3 consecutive correct answers in Math, difficulty upgrades to 'medium'",
+    "request": {
+      "student_id": "S001",
+      "question_id": "Q_0004",
+      "selected_answer": "Wheel"
+    },
+    "response": {
+      "student_id": "S001",
+      "question_id": "Q_0004",
+      "selected_answer": "Wheel",
+      "correct_answer": "Wheel",
+      "is_correct": true,
+      "next_difficulty": "medium",
+      "correct_streak": 0,
+      "accuracy_pct": 100.0,
+      "total_answered": 3
+    }
+  },
+  "submit_answer_incorrect": {
+    "request": {
+      "student_id": "S001",
+      "question_id": "Q_0005",
+      "selected_answer": "6"
+    },
+    "response": {
+      "student_id": "S001",
+      "question_id": "Q_0005",
+      "selected_answer": "6",
+      "correct_answer": "7",
+      "is_correct": false,
+      "next_difficulty": "easy",
+      "correct_streak": 0,
+      "accuracy_pct": 75.0,
+      "total_answered": 4
+    }
+  },
+  "student_profile": {
+    "student_id": "S001",
+    "profiles": [
+      {
+        "subject": "Math",
+        "difficulty": "easy",
+        "correct_streak": 0,
+        "total_answered": 4,
+        "accuracy_pct": 75.0
+      }
+    ]
+  }
+}

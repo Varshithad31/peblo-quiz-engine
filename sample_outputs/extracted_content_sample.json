@@ -1,0 +1,33 @@
+{
+  "source_id": "SRC_001",
+  "filename": "peblo_pdf_grade1_math_numbers.pdf",
+  "grade": 1,
+  "subject": "Math",
+  "num_chunks": 6,
+  "chunks": [
+    {
+      "id": "SRC_001_CH_01",
+      "source_id": "SRC_001",
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Counting Numbers 1 To 10",
+      "text": "Counting Numbers 1 to 10\n\nNumbers help us count objects around us. We use numbers every day — to count apples, pencils, and friends.\n\n1 - One apple\n2 - Two bananas\n3 - Three stars\n4 - Four books\n5 - Five fingers\n6 - Six balls\n7 - Seven days\n8 - Eight crayons\n9 - Nine birds\n10 - Ten toes\n\nPractice: Count the objects in each picture and write the number."
+    },
+    {
+      "id": "SRC_001_CH_02",
+      "source_id": "SRC_001",
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Shapes Around Us",
+      "text": "Shapes Around Us\n\nShapes are everywhere! Let's learn about basic shapes.\n\nA circle is round with no corners. A wheel is shaped like a circle.\nA square has 4 equal sides and 4 corners. A window is often shaped like a square.\nA triangle has 3 sides and 3 corners. A slice of pizza is shaped like a triangle.\nA rectangle has 4 sides — two long and two short. A door is shaped like a rectangle."
+    },
+    {
+      "id": "SRC_001_CH_03",
+      "source_id": "SRC_001",
+      "grade": 1,
+      "subject": "Math",
+      "topic": "Addition With Small Numbers",
+      "text": "Addition with Small Numbers\n\nAddition means putting numbers together to get a bigger number.\n\n2 + 3 = 5\nIf you have 2 apples and get 3 more, you have 5 apples altogether.\n\n4 + 1 = 5\n3 + 4 = 7\n5 + 5 = 10\n\nTip: You can use your fingers to help you add!"
+    }
+  ]
+}
